@@ -1,0 +1,42 @@
+package il.ac.tau.cs.software1.starfleet.model;
+import java.util.Set;
+
+public abstract class myAbstractSpaceship implements Spaceship {
+    private final String name;
+    private final int commissionYear;
+    private final float maximalSpeed;
+    private final Set<? extends CrewMember> crewMembers;
+    private static final int BASE_FIRE_POWER = 10;
+
+    protected myAbstractSpaceship(String name, int commissionYear, float maximalSpeed, Set<? extends CrewMember> crewMembers) {
+        this.name = name;
+        this.commissionYear = commissionYear;
+        this.maximalSpeed = maximalSpeed;
+        this.crewMembers = crewMembers;
+    }
+
+    @Override
+    public String getName(){
+        return this.name;
+    }
+
+    @Override
+    public int getCommissionYear(){
+        return this.commissionYear;
+    }
+
+    @Override
+    public float getMaximalSpeed(){
+        return this.maximalSpeed;
+    }
+
+    @Override
+    public Set<? extends CrewMember> getCrewMembers(){
+        return this.crewMembers;
+    }
+
+    @Override
+    public int getFirePower(){
+        return BASE_FIRE_POWER;
+    }
+}
