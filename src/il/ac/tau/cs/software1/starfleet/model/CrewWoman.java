@@ -14,6 +14,4 @@ public class CrewWoman extends myAbstractCrewMember {
 		super(name, age, yearsInService);
 	}
 
-	// TODO (Question 1): crew members also need equals and hashCode.
-	// Decide in which class they should be written.
 }

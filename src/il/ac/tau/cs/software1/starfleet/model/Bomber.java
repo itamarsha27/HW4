@@ -24,7 +24,7 @@ public class Bomber extends myAbstractBattleship {
 	@Override
 	public int getAnnualMaintenanceCost() {
 		int totalAnnualMaintenanceCost = BASE_ANNUAL_MAINTENANCE_COST;
-		totalAnnualMaintenanceCost += (getWeaponsCost() * (BASE_WEAPONS_DISCOUNT - getNumberOfTechnicians())) / 10;
+		totalAnnualMaintenanceCost += (getWeaponsCost() * (BASE_WEAPONS_DISCOUNT - getNumberOfTechnicians())) / BASE_WEAPONS_DISCOUNT;
 		return totalAnnualMaintenanceCost;
 	}
 
